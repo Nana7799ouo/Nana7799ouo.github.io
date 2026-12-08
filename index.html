@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A computing student's notes on networking and distributed systems.">
+  <title>Student field notes | Networking and distributed systems</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f3eb; color: #1a2623; font: 1rem/1.65 system-ui, sans-serif; }
+    main { width: min(100% - 3rem, 52rem); margin: 4rem auto; }
+    header { padding: 2.1rem 0 2.8rem; border-block: 2px solid #405b4e; }
+    h1, h2, h3 { font-family: Georgia, serif; line-height: 1.14; }
+    h1 { font-size: clamp(2.8rem, 8vw, 5.1rem); margin: 0 0 1.15rem; max-width: 12ch; }
+    h2 { font-size: 1.9rem; margin-top: 2.2rem; }
+    h3 { margin: 0 0 .5rem; font-size: 1.3rem; }
+    p { margin: 0; max-width: 65ch; }
+    .entries { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+    article { padding: 1.35rem; border: 1px solid #a8b8aa; background: #ffffff; }
+    footer { margin-top: 2rem; color: #405b4e; font-size: .9rem; }
+    @media (max-width: 35rem) { main { margin-block: 1.5rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Student field notes</h1>
+      <p>I am a computing student learning how systems communicate. I use small experiments to connect what I see in a browser or terminal with the packets and processes underneath.</p>
+    </header>
+    <section aria-labelledby="lab-work">
+      <h2 id="lab-work">What I’m working on</h2>
+      <div class="entries">
+        <article>
+          <h3>Media over a network</h3>
+          <p>I built a local client–server media experiment and examined the resulting traffic to connect application behavior with transport protocols.</p>
+        </article>
+        <article>
+          <h3>Hosting a web page</h3>
+          <p>I built this page as part of a networking exercise. The exercise follows one visit from the domain lookup to the route and the encrypted web connection.</p>
+        </article>
+      </div>
+    </section>
+    <footer>Coursework portfolio · Networking and distributed computing</footer>
+  </main>
+</body>
+</html>
